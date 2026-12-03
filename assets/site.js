@@ -89,3 +89,13 @@ if(canvas&&!reduced&&canvas.getContext){
  const motionQuery=window.matchMedia("(prefers-reduced-motion: reduce)");
  if(!motionQuery.matches)requestAnimationFrame(draw);
 }
+
+document.addEventListener("click",event=>{
+ const link=event.target.closest(".mobile-nav a");
+ if(link){
+  const nav=document.querySelector(".mobile-nav");
+  if(nav)nav.hidden=true;
+  menu?.setAttribute("aria-expanded","false");
+  menu?.setAttribute("aria-label","Open navigation");
+ }
+});
