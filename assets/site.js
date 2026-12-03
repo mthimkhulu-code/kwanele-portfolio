@@ -111,7 +111,7 @@ async function startWorld(){
    const cp=camPositions[index].clone().lerp(camPositions[next],blend);camera.position.lerp(cp,Math.min(1,dt*2.8));camera.position.x+=mouseX*.22;camera.position.y+=mouseY*.18;camera.lookAt(0,0,0);
    worlds.forEach((g,i)=>{
     const distance=Math.abs(smoothed-i),opacity=THREE.MathUtils.clamp(1-distance/1.05,0,1);
-    g.visible=opacity>.015;g.position.y+=(i-smoothed)*.08;g.rotation.y+=(.05+mouseX*.18)*dt*(i%2?-.7:.7);
+    g.visible=opacity>.015;g.position.y+=((i-smoothed)*.08-g.position.y)*Math.min(1,dt*2.8);g.rotation.y+=(.05+mouseX*.18)*dt*(i%2?-.7:.7);
     g.traverse(o=>{if(o.material&&"opacity"in o.material){o.material.transparent=true;const base=o.material.userData.baseOpacity??o.material.opacity;o.material.userData.baseOpacity=base;o.material.opacity=base*opacity}});
     const u=g.userData;
     if(u.kind===0){u.core.rotation.x+=dt*.18;u.core.rotation.y+=dt*.24;u.ring1.rotation.z+=dt*.14;u.ring2.rotation.x-=dt*.1;u.points.rotation.y-=dt*.08}
