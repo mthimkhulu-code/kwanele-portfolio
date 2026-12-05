@@ -1,117 +1,198 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="giemLshQ0Xe4LXv7shD6S_vvLhw_ESb3vvCvLmjm9ZE" />
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111814">
-<meta name="description" content="Kwanele Hadebe — BSc Information Technology graduate and junior software developer focused on Java, Spring Boot, REST APIs and backend systems.">
+<meta name="google-site-verification" content="giemLshQ0Xe4LXv7shD6S_vvLhw_ESb3vvCvLmjm9ZE">
+<title>Kwanele Hadebe | Software and backend developer</title>
+<meta name="description" content="Kwanele Hadebe is a BSc Information Technology graduate in Durban and an aspiring software developer focused on Java, Spring Boot, REST APIs and backend systems.">
 <meta name="author" content="Kwanele Hadebe">
-<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#e7ebe6">
 <link rel="canonical" href="https://kwanele-portfolio-seven.vercel.app/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kwanele Hadebe — Software Developer">
+<meta property="og:title" content="Kwanele Hadebe | Software and backend developer">
 <meta property="og:description" content="BSc IT graduate focused on Java, Spring Boot, REST APIs and backend systems.">
 <meta property="og:url" content="https://kwanele-portfolio-seven.vercel.app/">
-<title>Kwanele Hadebe - Software Developer</title>
-<link rel="stylesheet" href="/assets/site.css">
-<script defer src="/assets/site.js"></script>
+<meta property="og:image" content="https://kwanele-portfolio-seven.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kwanele Hadebe","url":"https://kwanele-portfolio-seven.vercel.app/","email":"mailto:kwanelekwa3222@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Durban","addressCountry":"ZA"},"alumniOf":{"@type":"CollegeOrUniversity","name":"North-West University"},"sameAs":["https://github.com/mthimkhulu-code","https://www.linkedin.com/in/kwanele-hadebe-768799253/"]}</script>
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/js/stage.js"></script>
+<script defer src="assets/js/main.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="wordmark" href="#home" aria-label="Kwanele Hadebe home">KH<span>.</span></a>
-  <nav class="desktop-nav" aria-label="Main navigation">
-    <a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="#home">Kwanele Hadebe</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
   </nav>
-  <a class="header-contact" href="mailto:kwanelekwa3222@gmail.com">Let's talk <span>↗</span></a>
-  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <span class="progress" aria-hidden="true"></span>
 </header>
+
+<div class="stage stage-fixed" aria-hidden="true"></div>
+
 <main id="main">
-  <div class="scene" aria-hidden="true">
-    <div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div><div class="scene-orbit orbit-three"></div>
-    <div class="scene-core"><div class="core-face face-front"></div><div class="core-face face-back"></div><div class="core-face face-left"></div><div class="core-face face-right"></div><div class="core-face face-top"></div><div class="core-face face-bottom"></div></div>
-    <span class="scene-node node-one"></span><span class="scene-node node-two"></span><span class="scene-node node-three"></span><span class="scene-node node-four"></span>
-    <div class="scene-caption"><span id="scene-chapter">01 / INTRODUCTION</span><span id="scene-status">IDEAS TAKE FORM</span></div>
-  </div>
-
-  <section class="hero page-width" id="home" data-chapter="0">
-    <p class="eyebrow"><span class="status-dot"></span> BSc IT GRADUATE <span class="eyebrow-divider">/</span> DURBAN, SOUTH AFRICA</p>
-    <h1>Software built<br>with <span>purpose.</span></h1>
-    <p class="hero-copy">I'm Kwanele Hadebe, a software developer focused on backend development, Java and building systems that are clear, reliable and useful.</p>
-    <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↓</span></a><a class="text-link" href="/resume.pdf" target="_blank" rel="noopener">View résumé ↗</a></div>
-    <div class="hero-meta"><span>JAVA · SPRING BOOT · BACKEND DEVELOPMENT</span><span>SCROLL TO EXPLORE ↓</span></div>
-  </section>
-
-  <section class="content-section page-width" id="about" data-chapter="1">
-    <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Curious about how<br><span>things work.</span></h2></div>
-    <div class="section-body">
-      <p class="lead">A BSc in Information Technology from North-West University gave me a foundation in programming, databases and software engineering. I enjoy understanding how the parts of a digital product connect.</p>
-      <p>From designing a data model to writing service logic and building an API, I like working through problems step by step. I value readable code, sensible architecture and solutions that are maintainable beyond the first release.</p>
-      <div class="principles"><div><span>01</span><p>Understand the problem.</p></div><div><span>02</span><p>Design the structure.</p></div><div><span>03</span><p>Build with intention.</p></div></div>
-    </div>
-  </section>
-
-  <section class="content-section page-width" id="work" data-chapter="2">
-    <div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><h2>Turning ideas<br>into <span>working systems.</span></h2></div>
-    <div class="section-body">
-      <article class="project-card">
-        <div class="project-top"><span>JAVA · SPRING BOOT · SQL</span><span>01 / PROJECT</span></div>
-        <h3>Student Management System</h3>
-        <p class="lead">A Java and Spring Boot backend for managing student records, structured around clear application layers.</p>
-        <p>REST endpoints connect incoming requests to service logic and repository operations, with a relational database handling persistence. The project explores how a backend can stay organised as responsibilities grow.</p>
-        <div class="architecture" aria-label="Request flow through the application"><span>CLIENT</span><i>→</i><span>REST API</span><i>→</i><span>SERVICE</span><i>→</i><span>DATABASE</span></div>
-        <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST API</span><span>SQL</span></div>
-        <a class="inline-link" href="https://github.com/mthimkhulu-code/student-management-system" target="_blank" rel="noopener noreferrer">View project on GitHub <span>↗</span></a>
-      </article>
-    </div>
-  </section>
-
-  <section class="content-section page-width" id="skills" data-chapter="3">
-    <div class="section-heading"><p class="eyebrow">03 / TOOLKIT</p><h2>The tools behind<br>the <span>work.</span></h2></div>
-    <div class="section-body">
-      <p class="lead">My main focus is backend development with Java and Spring Boot, supported by experience across databases, web technologies and core IT concepts.</p>
-      <div class="skills-grid">
-        <article class="skill-card"><span>01 / BACKEND</span><h3>Building services</h3><p>Java · Spring Boot · REST APIs · Gradle · Maven</p></article>
-        <article class="skill-card"><span>02 / LANGUAGES</span><h3>Programming</h3><p>Java · C# · JavaScript · Python (basic) · C++ (basic)</p></article>
-        <article class="skill-card"><span>03 / DATABASES</span><h3>Working with data</h3><p>MySQL · PostgreSQL · Oracle · Microsoft SQL Server</p></article>
-        <article class="skill-card"><span>04 / WEB</span><h3>Application development</h3><p>.NET · HTML · CSS · JavaScript</p></article>
-        <article class="skill-card"><span>05 / FOUNDATIONS</span><h3>Core IT knowledge</h3><p>Data structures · Software design · Operating systems · Networking fundamentals · Security fundamentals</p></article>
-        <article class="skill-card"><span>06 / TOOLS</span><h3>Daily workflow</h3><p>IntelliJ IDEA · VS Code · Git · GitHub · Draw.io · Figma</p></article>
+  <section class="ch hero" id="home" data-ch="0">
+    <div class="wrap"><div class="col">
+      <h1><span class="line"><span>Kwanele</span></span> <span class="line"><span>Hadebe</span></span></h1>
+      <p class="role">Aspiring software and backend developer</p>
+      <p class="lead">I build practical software with Java and Spring Boot: systems that are clear, reliable and useful.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+        <a class="link" href="resume.pdf" target="_blank" rel="noopener">View résumé</a>
       </div>
+      <p class="note">BSc Information Technology graduate, based in Durban, South Africa.</p>
     </div>
+    <div class="slot" data-slot="0" aria-hidden="true"></div></div>
   </section>
 
-  <section class="content-section page-width" id="experience" data-chapter="4">
-    <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Learning is better<br><span>when shared.</span></h2></div>
-    <div class="section-body">
-      <article class="timeline-item">
-        <div class="timeline-date">FEB 2024 — PRESENT</div>
-        <div><p class="eyebrow">EXPERIENCE</p><h3>Supplementary Instructor</h3><p class="organisation">North-West University</p>
-          <p>Support first- and second-year students through weekly programming sessions, practical explanations and debugging guidance.</p>
-          <ul><li>Teach programming fundamentals in ITSP111, ITSP113 and STTN121.</li><li>Help students break complex problems into manageable steps.</li><li>Guide debugging and encourage clear, maintainable code.</li><li>Explain GUI design and event-driven programming concepts.</li></ul>
+  <section class="ch about" id="about" data-ch="1">
+    <div class="wrap"><div class="col">
+      <h2><span class="line"><span>Curious about</span></span> <span class="line"><span>how things work.</span></span></h2>
+      <div class="slot" data-slot="1" aria-hidden="true"></div>
+      <p class="lead">A BSc in Information Technology at North-West University gave me a foundation in programming, databases and software engineering.</p>
+      <ol class="journey">
+        <li><h3>Learning the building blocks</h3><p>Programming fundamentals, object-oriented design, data structures and databases, with Java at the centre.</p></li>
+        <li><h3>Seeing the whole system</h3><p>I moved from writing individual functions to thinking about how a backend fits together: the data model, the API and the logic connecting them.</p></li>
+        <li><h3>Passing it on</h3><p>As a Supplementary Instructor I help other students with programming. Explaining an idea clearly makes me understand it properly.</p></li>
+        <li><h3>Next step</h3><p>A junior software development role where I can build backend systems and keep learning from a team.</p></li>
+      </ol>
+      <h3 class="sub">How I approach a problem</h3>
+      <p class="approach"><span>Understand the problem.</span> <span>Design the structure.</span> <span>Build with intention.</span></p>
+      <p>I work through problems step by step, and I value readable code, sensible architecture and solutions that stay maintainable after the first release.</p>
+    </div></div>
+  </section>
+
+  <section class="ch skills" id="skills" data-ch="2">
+    <div class="wrap"><div class="col">
+      <h2><span class="line"><span>The tools behind</span></span> <span class="line"><span>the work.</span></span></h2>
+      <p class="lead">My main focus is backend development with Java and Spring Boot. Pick a layer to light it up in the stack.</p>
+      <div class="slot" data-slot="2" aria-hidden="true"></div>
+      <ul class="layers">
+        <li><button type="button" data-layer="0" aria-pressed="false">Web and interfaces</button><p>HTML, CSS and SCSS, JavaScript, React, .NET</p></li>
+        <li><button type="button" data-layer="1" aria-pressed="true">Backend and APIs</button><p>Java, Spring Boot, REST APIs, Gradle, Maven</p></li>
+        <li><button type="button" data-layer="2" aria-pressed="false">Languages</button><p>Java, C#, JavaScript, SQL, Python (basic), C++ (basic)</p></li>
+        <li><button type="button" data-layer="3" aria-pressed="false">Databases</button><p>MySQL, PostgreSQL, Oracle, Microsoft SQL Server, Supabase</p></li>
+        <li><button type="button" data-layer="4" aria-pressed="false">Foundations</button><p>Data structures, software design, operating systems, networking fundamentals, security fundamentals</p></li>
+      </ul>
+      <dl class="also">
+        <dt>Daily tools</dt><dd>IntelliJ IDEA, VS Code, Git, GitHub, Draw.io, Figma</dd>
+        <dt>How I work</dt><dd>Problem solving, communication, teamwork, time management</dd>
+      </dl>
+    </div></div>
+  </section>
+
+  <section class="ch work" id="work" data-ch="3">
+    <div class="wrap"><div class="col">
+      <h2><span class="line"><span>Student Management</span></span> <span class="line"><span>System</span></span></h2>
+      <p class="lead">A Spring Boot backend for managing students, lecturers, courses, programmes, departments, enrolments and grades.</p>
+      <p>It is organised into controllers, services and repositories, takes and returns dedicated request and response objects, and stores its data in PostgreSQL. Sign-in issues a JSON Web Token that protects the API.</p>
+      <ul class="tags" aria-label="Technologies used"><li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>Spring Data JPA</li><li>PostgreSQL</li><li>OpenAPI</li><li>Maven</li></ul>
+      <div class="actions"><a class="btn" href="https://github.com/mthimkhulu-code/student-management-system" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+
+      <h3 class="sub">Follow a request through it</h3>
+      <div class="slot" data-slot="3" aria-hidden="true"></div>
+      <div class="flow">
+        <ol>
+          <li><button type="button" data-step="0" aria-pressed="true">Client</button></li>
+          <li><button type="button" data-step="1" aria-pressed="false">JWT filter</button></li>
+          <li><button type="button" data-step="2" aria-pressed="false">Controller</button></li>
+          <li><button type="button" data-step="3" aria-pressed="false">Service</button></li>
+          <li><button type="button" data-step="4" aria-pressed="false">Repository</button></li>
+          <li><button type="button" data-step="5" aria-pressed="false">Database</button></li>
+        </ol>
+        <p class="flow-text" aria-live="polite">The client sends an HTTP request, such as GET /api/students, with its token.</p>
+        <button type="button" class="btn ghost send">Send a request</button>
+      </div>
+
+      <h3 class="sub">Explore the API</h3>
+      <p>These routes come from the project's controllers.</p>
+      <div class="api">
+        <div class="api-tabs" role="group" aria-label="API resource">
+          <button type="button" data-res="students" aria-pressed="true">Students</button>
+          <button type="button" data-res="lecturers" aria-pressed="false">Lecturers</button>
+          <button type="button" data-res="courses" aria-pressed="false">Courses</button>
+          <button type="button" data-res="programs" aria-pressed="false">Programmes</button>
+          <button type="button" data-res="departments" aria-pressed="false">Departments</button>
+          <button type="button" data-res="enrollments" aria-pressed="false">Enrolments</button>
+          <button type="button" data-res="grades" aria-pressed="false">Grades</button>
+          <button type="button" data-res="auth" aria-pressed="false">Sign-in</button>
         </div>
-      </article>
-      <article class="timeline-item">
-        <div class="timeline-date">2023 — 2026</div>
-        <div><p class="eyebrow">EDUCATION · COMPLETED</p><h3>BSc Information Technology</h3><p class="organisation">North-West University</p><p>Completed. A foundation in programming, object-oriented design, databases and software engineering.</p></div>
-      </article>
-    </div>
+        <ul class="routes">
+          <li><b>POST</b><code>/api/students</code></li>
+          <li><b>GET</b><code>/api/students</code></li>
+          <li><b>GET</b><code>/api/students/{id}</code></li>
+          <li><b>PUT</b><code>/api/students/{id}</code></li>
+          <li><b>DELETE</b><code>/api/students/{id}</code></li>
+        </ul>
+      </div>
+    </div></div>
   </section>
 
-  <section class="contact-section" id="contact" data-chapter="5">
-    <div class="page-width contact-inner">
-      <p class="eyebrow">05 / WHAT'S NEXT</p>
-      <h2>Let's build something<br><span>meaningful.</span></h2>
-      <p class="lead">Open to junior software development opportunities and conversations around backend engineering. If there's a role or project where I could contribute, I'd be glad to hear from you.</p>
-      <a class="contact-email" href="mailto:kwanelekwa3222@gmail.com">kwanelekwa3222@gmail.com <span>↗</span></a>
-      <div class="social-links"><a href="https://www.linkedin.com/in/kwanele-hadebe-768799253/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/mthimkhulu-code" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="/resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div>
-    </div>
+  <section class="ch experience" id="experience" data-ch="4">
+    <div class="wrap"><div class="col">
+      <h2><span class="line"><span>Learning is better</span></span> <span class="line"><span>when shared.</span></span></h2>
+      <div class="slot" data-slot="4" aria-hidden="true"></div>
+      <div class="timeline">
+        <article>
+          <p class="date">February 2024 to November 2026</p>
+          <h3>Supplementary Instructor</h3>
+          <p class="org">North-West University</p>
+          <p>Supported first and second year students in three modules: <strong>ITSP111, ITSP113 and STTN121</strong>.</p>
+          <h4>Teaching</h4>
+          <ul>
+            <li>Led weekly sessions to reinforce programming concepts and coding logic.</li>
+            <li>Delivered interactive tutorials on core topics.</li>
+            <li>Tutored individuals and groups, and offered one-on-one support to struggling students.</li>
+          </ul>
+          <h4>Technical mentoring</h4>
+          <ul>
+            <li>Helped students understand GUI design and event-driven programming.</li>
+            <li>Guided practical sessions on user interface development.</li>
+            <li>Troubleshot students' coding problems during labs and encouraged clear, maintainable code.</li>
+            <li>Explained good practice for usability and layout design.</li>
+          </ul>
+        </article>
+        <article>
+          <p class="date">February 2023 to November 2026</p>
+          <h3>BSc Information Technology</h3>
+          <p class="org">North-West University</p>
+          <p>A foundation in programming, object-oriented design, databases and software engineering.</p>
+        </article>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="ch contact" id="contact" data-ch="5">
+    <div class="wrap"><div class="col">
+      <h2><span class="line"><span>Let's build</span></span> <span class="line"><span>something useful.</span></span></h2>
+      <div class="slot" data-slot="5" aria-hidden="true"></div>
+      <p class="lead">I'm open to junior software development opportunities and conversations about backend engineering.</p>
+      <a class="email" href="mailto:kwanelekwa3222@gmail.com">kwanelekwa3222<wbr>@gmail.com</a>
+      <div class="actions">
+        <a class="btn" href="mailto:kwanelekwa3222@gmail.com">Email me</a>
+        <button class="btn ghost copy" type="button" hidden>Copy email address</button>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/kwanele-hadebe-768799253/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/mthimkhulu-code" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      </ul>
+      <footer><span>© 2026 Kwanele Hadebe, Durban</span> <a href="#home">Back to top</a></footer>
+    </div></div>
   </section>
 </main>
-<footer class="site-footer page-width"><a class="wordmark" href="#home">KH<span>.</span></a><span>© <span id="year"></span> KWANELE HADEBE</span><span>MADE WITH CURIOSITY.</span></footer>
 </body>
 </html>

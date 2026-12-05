@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kwanele-portfolio-seven.vercel.app/sitemap.xml
